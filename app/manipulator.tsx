@@ -70,7 +70,7 @@ const styles = StyleSheet.create({
     fontSize: 20,
     fontWeight: 'bold',
     marginBottom: 20,
-    fontFamily: 'Inter-Black', // You can use your new font here!
+    fontFamily: 'Inter-Black', 
   },
   imageContainer: {
     marginVertical: 20,
